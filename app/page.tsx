@@ -14,7 +14,7 @@ import Testimonials from "@/components/sections/Testimonials";
 import Marquee from "@/components/sections/marquee";
 import WhoWeAre from "@/components/sections/who-we-are";
 import { SecretDialog } from "@/components/ui/secret-dialog";
-import DevFestInvitation from "@/components/devfest-invitation";
+// import DevFestInvitation from "@/components/devfest-invitation";
 
 export default function Home() {
   const [isSecretDialogOpen, setIsSecretDialogOpen] = useState(false);
@@ -57,7 +57,7 @@ export default function Home() {
 
       {/* Secret Dialog */}
       <SecretDialog isOpen={isSecretDialogOpen} onClose={() => setIsSecretDialogOpen(false)} />
-      <DevFestInvitation ready={loaderDone && !isSecretDialogOpen} />
+      {/* <DevFestInvitation ready={loaderDone && !isSecretDialogOpen} /> */}
     </div>
   );
 }
