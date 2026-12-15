@@ -5,7 +5,7 @@ import { events2022, devfestNoida2022, gdgNoidaLaunch, indiafoss20, womenInCloud
 import { events2023, dataScienceMeetup, designSamvaadBeyondAesthetics, devfestNoida2023, ioExtendedNoida5c9dab9b95cc4028Acc23c06653b493f, theDataGenAiNexus } from "./2023";
 import { events2024, bhashaTechathonLaunchEvent, dataAndAiNexus40, designSamwaad20, devfestNoida2024, googleIoExtended97e25a74Bdcb47f2B226E48eb149944e, googleIoStreamingParty, impactTheFutureWomenSDay2024, startupSuccessDaysNoida, theDataGenAiNexus110096fe1715452cAcc24d8936b385be, theProductPlayground } from "./2024";
 import { events2025, dataAndAiNexus50, designSamvaad, devfestNoida2025, journeyIntoOpenSource, redefinePossibleIwd2025, theProductMixer } from "./2025";
-import { events2026, agenticPremiereLeague, dataAndAiNexus70, designSamvaad2026, devfestNoida2026, foundAndFixedSearchAndObservability, womenSDay2026BreakThePattern } from "./2026";
+import { events2026, agenticPremiereLeague, dataAndAiNexus70, dataAndAiNexus80, designSamvaad2026, devfestNoida2026, foundAndFixedSearchAndObservability, womenSDay2026BreakThePattern } from "./2026";
 import { eventsOther, designMixer, dpgDialogues } from "./other";
 
 export {
@@ -55,6 +55,7 @@ export const gdgNoidaEvents: EventsCatalog = {
   "data-and-ai-nexus-4-0": dataAndAiNexus40,
   "data-and-ai-nexus-5-0": dataAndAiNexus50,
   "data-and-ai-nexus-7-0": dataAndAiNexus70,
+  "data-and-ai-nexus-8-0": dataAndAiNexus80,
   "data-science-meetup": dataScienceMeetup,
   "design-mixer": designMixer,
   "design-samvaad": designSamvaad,
