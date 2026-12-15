@@ -4,11 +4,13 @@ import { designSamvaad2026 } from "./design-samvaad-2026";
 import { devfestNoida2026 } from "./devfest-noida-2026";
 import { foundAndFixedSearchAndObservability } from "./found-and-fixed-search-and-observability";
 import { womenSDay2026BreakThePattern } from "./women-s-day-2026-break-the-pattern";
+import {dataAndAiNexus80} from "./data-and-ai-nexus-8-0";
 import { sns } from "./sketchnship";
 
 export {
   agenticPremiereLeague,
   dataAndAiNexus70,
+  dataAndAiNexus80,
   designSamvaad2026,
   devfestNoida2026,
   foundAndFixedSearchAndObservability,
@@ -17,6 +19,7 @@ export {
 };
 
 export const events2026 = [
+  { id: "data-and-ai-nexus-8-0", ...dataAndAiNexus80["2026"] },
   { id: "devfest-noida-2026", ...devfestNoida2026["2026"] },
   { id: "design-samvaad-2026", ...designSamvaad2026["2026"] },
   { id: "agentic-premiere-league", ...agenticPremiereLeague["2026"] },
