@@ -180,7 +180,7 @@ export const dataAndAiNexus80: EventsCatalog["data-and-ai-nexus-8-0"] = {
               "endTime": "16:00",
               "title": "Closing Keynote",
               "description": "",
-              "speakers": []
+              "speakers": [] 
             }
           ]
         }
